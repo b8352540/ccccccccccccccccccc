@@ -1,0 +1,14 @@
+name: Ideias
+version: '1.0.0'
+main: me.ideias.IdeiasPlugin
+api-version: '26.3'
+
+commands:
+  ideias:
+    description: Abre o bau das reliquias
+    permission: ideias.usar
+
+permissions:
+  ideias.usar:
+    description: Permite abrir o /ideias
+    default: op

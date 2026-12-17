@@ -1,0 +1,16 @@
+xray:
+  duracao-segundos: 60
+  recarga-segundos: 300
+  raio: 16
+construtor:
+  # tamanho maximo de cada lado do terreno, em blocos
+  lado-maximo: 100
+gelo:
+  raio: 20
+  duracao-segundos: 5
+  recarga-segundos: 60
+picareta:
+  segundos-bloco-inquebravel: 20
+  blocos-inquebraveis:
+    - BEDROCK
+    - END_PORTAL_FRAME
